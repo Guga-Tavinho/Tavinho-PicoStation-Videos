@@ -1,9 +1,10 @@
 # Tavinho PicoStation Videos
 
-Vídeos de jogos de PS1 para o menu da custom firmware Tavinho PicoStation. No menu, a capa do jogo é trocada por um vídeo que toca quando o cursor para em cima dele.
+Vídeos e capas de jogos de PS1 para o menu da custom firmware Tavinho PicoStation. No menu, a capa do jogo é trocada por um vídeo que toca quando o cursor para em cima dele; L2 e R2 alternam entre o vídeo e a capa.
 
 - **2.581 vídeos** na pasta [`videos/`](videos), em MP4 (H.264, 320x240).
-- Cada arquivo tem o **nome do jogo no padrão Redump**, por exemplo `Crash Bandicoot (USA).mp4`. É o mesmo nome do `.cue` no cartão SD, para que o vídeo seja achado sem configurar nada.
+- **4.889 capas** na pasta [`capas/`](capas), em JPG (frente da caixa, 2D).
+- Cada arquivo tem o **nome do jogo no padrão Redump**, por exemplo `Crash Bandicoot (USA).mp4` e `Crash Bandicoot (USA).jpg`. É o mesmo nome do `.cue` no cartão SD, para que o vídeo e a capa sejam achados sem configurar nada.
 
 ## Como usar no PicoStation
 
@@ -35,6 +36,8 @@ SD:/
 ```
 
 Se o jogo não tiver `.vid`, o menu mostra a capa `.cov`, como na firmware original.
+
+As capas também precisam ser convertidas: cada `.jpg` vira um `.cov` de 128x128 com 256 cores. A ferramenta Multi Tools PicoStation faz isso sozinha ao escolher a imagem de um jogo ("Capa de imagem...").
 
 O espaço no cartão depende da duração: cerca de 6,5 MB por jogo com 30 s e 3,3 MB com 15 s.
 
